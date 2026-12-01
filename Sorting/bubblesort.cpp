@@ -31,5 +31,5 @@ int main(){
 /*TC for this is O(N^2) for the average and the worst case 
 but if the array given is already sorted then we ony run the loop one time and if no swap happens for the
 first time which means that the array was sorted and we break from the loop 
-in this case the TC will be O(N)
+in this case the TC will be O(N);
 */
