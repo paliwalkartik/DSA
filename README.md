@@ -3,17 +3,18 @@
 Welcome to my Data Structures and Algorithms repository. This workspace is dedicated to building strong problem-solving logic, mastering core computer science concepts, and maintaining a consistent coding habit.
 
 ## 🚀 Core Focus
-Currently tackling **Striver's A2Z DSA Sheet**, working progressively from foundational mathematics and hashing up to sorting, arrays, dynamic programming, and graph algorithms.
+Currently tackling **Striver's A2Z DSA Sheet**, working progressively from foundational mathematics, hashing, and sorting up to arrays, dynamic programming, and graph algorithms.
 
-## 📊 Progress Tracker (Step 1: Learn the Basics)
+## 📊 Progress Tracker
 | Module | Topic | Status |
 | :--- | :--- | :--- |
 | **1.1 – 1.2** | C++ Basics & Patterns | ✅ Completed |
 | **1.3** | C++ STL | ✅ Completed |
 | **1.4** | Basic Maths | ✅ Completed |
 | **1.5** | Basic Recursion (incl. Climbing Stairs) | ✅ Completed |
-| **1.6** | Basic Hashing (Arrays, ASCII, Maps) | 🔄 In Progress |
-| **2.0** | Sorting Techniques | ⏳ Up Next |
+| **1.6** | Basic Hashing (Arrays, ASCII, Maps) | ✅ Completed |
+| **2.0** | Sorting Techniques | ✅ Completed |
+| **3.0** | Arrays | ⏳ Up Next |
 
 ## 🛠️ Tech Stack & Environment
 - **Primary Languages:** C++, Python
@@ -34,5 +35,7 @@ Currently tackling **Striver's A2Z DSA Sheet**, working progressively from found
  ┃ ┗ 📜 climbing_stairs.cpp
  ┣ 📂 05-Hashing
  ┃ ┗ 📜 hashing.cpp
+ ┣ 📂 06-Sorting
+ ┃ ┗ 📜 sorting.cpp
  ┣ 📜 .gitignore
  ┗ 📜 README.md
