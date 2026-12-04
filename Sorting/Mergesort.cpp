@@ -42,3 +42,6 @@ int main(){
     return 0;
 
 }
+
+/*TC of merge sort is O(nlog base 2 n){For all best average worst case} as you are dividing every part by 2
+SC of merge sort is O(N)*/
