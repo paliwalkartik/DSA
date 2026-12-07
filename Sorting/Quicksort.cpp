@@ -33,4 +33,5 @@ vector<int> quickSort(vector<int> arr) {
 }
 
 /*TC of th the quick sort is nlogn
-SC of the quick sort is O(1)*/
+SC of the quick sort is O(1)
+*/
